@@ -24,9 +24,12 @@
  
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,vscode,github,figma,tailwind,git,javascript,nextjs,swift" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,bash,html,css,swift,kotlin,rust,cpp,py,react,nextjs,tailwind,bootstrap,figma,nodejs,npm,mongodb,mysql,postgres,sqlite,firebase,supabase,git,github,gitlab,docker,linux,ubuntu,windows,apple,nginx,postman,vscode,visualstudio,pycharm&perline=12" />
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
+</p>
 
 
 
